@@ -30,13 +30,13 @@ resources:
   repositories:
   - repository: sonic-mgmt-common
     type: github
-    name: sonic-net/sonic-mgmt-common
-    endpoint: sonic-net
+    name: arthur-cog-sonic/sonic-mgmt-common
+    endpoint: arthur-cog-sonic
     ref: refs/heads/$(BUILD_BRANCH)
   - repository: sonic-swss-common
     type: github
-    name: sonic-net/sonic-swss-common
-    endpoint: sonic-net
+    name: arthur-cog-sonic/sonic-swss-common
+    endpoint: arthur-cog-sonic
     ref: refs/heads/$(BUILD_BRANCH)
 
 stages:
@@ -47,7 +47,7 @@ stages:
     timeoutInMinutes: 60
 
     pool:
-      name: sonicso1ES-amd64
+      name: sonic-build
       vmImage: ubuntu-22.04
 
     variables:
